@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0423/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說分別善惡所起經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0729.xml
+    old_id: T17n0729
+hash: sha256:6d9171038cba641252b9c2c4d4b21389ccc61b1d79e288e52ba76a33cccaeeae

@@ -37,9 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0423_000.yaml, hash: 'sha256:6d9171038cba641252b9c2c4d4b21389ccc61b1d79e288e52ba76a33cccaeeae'}
-  - {seq: 1, filename: KR6i0423_001.yaml, hash: 'sha256:7f84944d10757ac60e7d88d02da6ec5c6fa1bfa81674561bf31fbb73c0f7d774'}
+  - {seq: 1, filename: KR6i0423_001.yaml, hash: 'sha256:f6892d6ad112bca58a905344233b051ef8b8224b5f7fe56636014b38ac4c4559'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0423_001.markers.yaml, hash: 'sha256:b870ca5d364a266f1a3e60b410f48d26d63c24c7636be8615f3f6486504d67b2'}
+  - {seq: 0, role: markers, filename: assets/KR6i0423_000.markers.yaml, hash: 'sha256:4cfbf3655b3acc6b351253b6a0ee75b8b459b56a6ed0e04eb255287030fc10e8'}
+  - {seq: 1, role: markers, filename: assets/KR6i0423_001.markers.yaml, hash: 'sha256:974105cd1ece3f6f36fc2cb16e638495e3d326df06012fff58d6920f566ac8ac'}
 table_of_contents:
 - ref:
     seq: 1
@@ -51,7 +52,4 @@ table_of_contents:
   label: 佛說分別善惡所起經
   type: juan
   level: 1
-hash: sha256:b82ba14f62b49fb09d6ece0ebd4add6a24d5fba8c923ab82a5604487daf9c118
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f23dc308c9dc838aa1e6e8d67771e94b411e96386233049e6af75dd8aba97b8a

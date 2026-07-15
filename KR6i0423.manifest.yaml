@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0423/v1
 canonical_location: https://kanripo.org/bkk/KR6i0423/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說分別善惡所起經
   identifiers:
@@ -37,10 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0423_000.yaml, hash: 'sha256:6d9171038cba641252b9c2c4d4b21389ccc61b1d79e288e52ba76a33cccaeeae'}
-  - {seq: 1, filename: KR6i0423_001.yaml, hash: 'sha256:f6892d6ad112bca58a905344233b051ef8b8224b5f7fe56636014b38ac4c4559'}
+  - {seq: 1, filename: KR6i0423_001.yaml, hash: 'sha256:4d46d3720bb937083a21c3ada96b3f86cc3f21be0d3ab2449f496498529ab50a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0423_000.markers.yaml, hash: 'sha256:4cfbf3655b3acc6b351253b6a0ee75b8b459b56a6ed0e04eb255287030fc10e8'}
-  - {seq: 1, role: markers, filename: assets/KR6i0423_001.markers.yaml, hash: 'sha256:974105cd1ece3f6f36fc2cb16e638495e3d326df06012fff58d6920f566ac8ac'}
+  - {seq: 1, role: markers, filename: assets/KR6i0423_001.markers.yaml, hash: 'sha256:fbf24dd7587a62d2bb42767bdc8daafdae74e401cd8d0340a354ef8ebf687537'}
 table_of_contents:
 - ref:
     seq: 1
@@ -52,4 +52,7 @@ table_of_contents:
   label: 佛說分別善惡所起經
   type: juan
   level: 1
-hash: sha256:f23dc308c9dc838aa1e6e8d67771e94b411e96386233049e6af75dd8aba97b8a
+hash: sha256:9edf4817a7cd81cb6d2afa0eab4be480f1573fd7e2c411f01d0a38a98cf97a8a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
